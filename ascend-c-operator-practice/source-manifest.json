@@ -1,0 +1,2386 @@
+{
+  "archives": [
+    {
+      "operator": "ConcatD",
+      "submission_id": 1332373,
+      "source_archive": "ConcatD_submission_1332373.zip",
+      "archive_sha256": "a4ddb4e85cd8faceaeaa7244fd718f4b7e706d96932820fae48960f4e92ced70",
+      "file_count": 38,
+      "source_bytes": 139772,
+      "core_strategy": "多核",
+      "evaluation": "Pass (截图确认)"
+    },
+    {
+      "operator": "ConfusionTransposeD",
+      "submission_id": 1332827,
+      "source_archive": "ConfusionTransposeD_submission_1332827.zip",
+      "archive_sha256": "cb10210bd0a887fdbb854691b9f9c38870a4b66c5d07e99cb789854a0b928d75",
+      "file_count": 38,
+      "source_bytes": 139814,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "CtcLossV2",
+      "submission_id": 1333584,
+      "source_archive": "CtcLossV2_submission_1333584.zip",
+      "archive_sha256": "1e43140d39d3de24a9c8fa0767d61ea7623150fd6c8af9dbd4d81e066b10b625",
+      "file_count": 38,
+      "source_bytes": 150699,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "LayerNormV3",
+      "submission_id": 1334425,
+      "source_archive": "LayerNormV3_submission_1334425.zip",
+      "archive_sha256": "63dad75a37d7f40b57485d90b0b0e8a1d10e8260d4090daa5b52ff9ad9f804cf",
+      "file_count": 38,
+      "source_bytes": 149151,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "MultilabelMarginLoss",
+      "submission_id": 1334738,
+      "source_archive": "MultilabelMarginLoss_submission_1334738.zip",
+      "archive_sha256": "2e0bbdad0283f7bc2e072ebd3f61bebce85006a7a631d4127c46adfe8db4c41f",
+      "file_count": 38,
+      "source_bytes": 138588,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "PadV3Grad",
+      "submission_id": 1335076,
+      "source_archive": "PadV3Grad_submission_1335076.zip",
+      "archive_sha256": "2d3be89561bbcbe7f6980a07e347957fd9f56a8ed528756911c18ab2f05be57a",
+      "file_count": 38,
+      "source_bytes": 139404,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "PReluGradUpdate",
+      "submission_id": 1335685,
+      "source_archive": "PReluGradUpdate_submission_1335685.zip",
+      "archive_sha256": "fbb74c280b3292c0d80b92ef7933af3bf205fe1345f973843195206471798889",
+      "file_count": 38,
+      "source_bytes": 133287,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "QuantUpdateScatter",
+      "submission_id": 1336179,
+      "source_archive": "QuantUpdateScatter_submission_1336179.zip",
+      "archive_sha256": "27ae80f122371fcaba820e82fd39af1371828e2e8df35b722bf4586ce394a4f3",
+      "file_count": 38,
+      "source_bytes": 142080,
+      "core_strategy": "单核",
+      "evaluation": "用户此前报告前八题通过；待核验本次提交"
+    },
+    {
+      "operator": "StridedSliceGrad",
+      "submission_id": 1345403,
+      "source_archive": "StridedSliceGrad_submission_1345403.zip",
+      "archive_sha256": "b357b0d77d07a3c94de0f342a255711909534bd1c9a72e2e5576e8a0b6c46e90",
+      "file_count": 38,
+      "source_bytes": 162751,
+      "core_strategy": "条件多核",
+      "evaluation": "未提供该提交的评测结果"
+    },
+    {
+      "operator": "SyncBatchNormGatherStats",
+      "submission_id": 1337729,
+      "source_archive": "SyncBatchNormGatherStats_submission_1337729.zip",
+      "archive_sha256": "dd1b2ebd77eb44ff15bae0e09afe369434ac68cde90453bbb34d74fc952149d7",
+      "file_count": 38,
+      "source_bytes": 149228,
+      "core_strategy": "单核",
+      "evaluation": "未提供该提交的评测结果"
+    }
+  ],
+  "files": [
+    {
+      "path": "operators/01_ConcatD/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/build.sh",
+      "sha256": "4b270d8e5420512cec06b4900d782666fbd77746f542a172deb3895c1dcd87f0",
+      "bytes": 4655,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/CMakeLists.txt",
+      "sha256": "acae20eec3e9f1ed0ac22e94990a7c3d8c1ca415d81a8864546d287127ed9d98",
+      "bytes": 849,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_kernel/concat_d.h",
+      "sha256": "a35c82c4051d5578729c1a9d832d59812bc948055c9e3dac5c1ad6ffaebacbe9",
+      "bytes": 3388,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_kernel/concat_d.cpp",
+      "sha256": "ab35e6784aeaee1c66fba90f203952e2b86630dbf3baea395ce7159f306e99ce",
+      "bytes": 461,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_kernel/concat_d_tiling_data.h",
+      "sha256": "a9d66402aaf4d219153eeb5887975f5570c5310d5cf4dc45a3df62f9d27ac7b5",
+      "bytes": 643,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_kernel/concat_d_tiling_key.h",
+      "sha256": "ca9550414f163ea13c3dc3b70101c9a8e8b139f78e2aa81c8d445c7622d42f42",
+      "bytes": 564,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_host/concat_d_def.cpp",
+      "sha256": "5e0d9a41e307bef7200f7a324494806685c877b0aba322e96f28e621d6fdf200",
+      "bytes": 2837,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_host/concat_d_infershape.cpp",
+      "sha256": "0b6fabacbe5a2d3a25478495e0f6e68c93d01f83a25a43abdb411a2bf53f8f18",
+      "bytes": 2137,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_host/concat_d_tiling.cpp",
+      "sha256": "05cb0db9335a5c09d1a0eddc2545493c88ae159b575238a592f1087888762712",
+      "bytes": 5460,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/examples/run.sh",
+      "sha256": "63dee53a6a4a87f34256d02d8bbd05aae2f55f934543a6f7057024d880a57570",
+      "bytes": 736,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/examples/test_aclnn_concat_d.cpp",
+      "sha256": "010650c5a57059964d541cf65fe26710e024c5003c496cf66c8642864dc97553",
+      "bytes": 1650,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/examples/CMakeLists.txt",
+      "sha256": "90703f042ed219655c1bdb32817303b6367d7d8de4341a443e15251d2526e388",
+      "bytes": 689,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/samples/sample.py",
+      "sha256": "52dc6f6ff28b8bacc0f92504c62e41de994c5e5054e4838834ba315e1280f1b0",
+      "bytes": 3272,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/samples/case.json",
+      "sha256": "34ca8037ec84c4ea21381bc1bbcf1ae9ccf4403a2340ff9b2d039163a005d995",
+      "bytes": 1261,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/samples/reference.py",
+      "sha256": "366c013b085d92568d1bc28e0890644bca7cf607d5ab9cd0cfe9dff713557215",
+      "bytes": 7712,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/run.sh",
+      "sha256": "aeb389b501dae1830068ebb420a2050cad0a7a4e329ab36b846b0b955e3e9906",
+      "bytes": 802,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/CMakeLists.txt",
+      "sha256": "023247e8f58837a8e933ded7b131a74ac86e7bf2a8897a6712304f39d063a43c",
+      "bytes": 2162,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_kernel/concat_d_tiling.h",
+      "sha256": "d816d3bd42555c415e5894848e8d15fbd9314f09a9d171a62dc131476d20bea1",
+      "bytes": 1003,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_kernel/test_concat_d.cpp",
+      "sha256": "423f6ca21901459b298849fdb098c3adb1431f4d663bd16e5ba991411e728f16",
+      "bytes": 4279,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "55f9cb09e0df01e29464b43e8528ac2dd5e14ead55ae78a6d74f82822af6a408",
+      "bytes": 3029,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_kernel/concat_d_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_host/test_concat_d_tiling.cpp",
+      "sha256": "2e15d4c9515825d1e2faf4cc117b2a5e27629cbcdf293f2dd07a8ea8c7e2f6b5",
+      "bytes": 3499,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "dddcfcb38e996f3590324e0085f189c10884d03dc37c62a6884c7b86a9af9ed2",
+      "bytes": 1684,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "49ea61c92da0838b5c917920773d06729b918a78d7a9a32381f176f20c2b0c04",
+      "bytes": 2589,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/01_ConcatD/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1332373
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/build.sh",
+      "sha256": "8b063ed52a4e8ee7862c8301e8733134a2d45c05b26cac5f8b097e1691f538f2",
+      "bytes": 4668,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/CMakeLists.txt",
+      "sha256": "4f92dca37cbcb63ce31d41323868999b398ab95aa8681301e131f09914ea395a",
+      "bytes": 875,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_kernel/confusion_transpose_d.cpp",
+      "sha256": "2346c2419f217c4762db9db7131eb37ce08ac3b2fc3a21d07391442d5f3ab747",
+      "bytes": 469,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_kernel/confusion_transpose_d_tiling_data.h",
+      "sha256": "f3b3b50fcf4978ec172f42fe2d0bf57d75d4177da57b8b7ac271b79ff6b72789",
+      "bytes": 568,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_kernel/confusion_transpose_d.h",
+      "sha256": "b458fda9d92874eb15f9022141d5dd11caf3d18cd7d1d58f971b630f799fbda1",
+      "bytes": 3287,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_kernel/confusion_transpose_d_tiling_key.h",
+      "sha256": "8b3eb0dc10bcf52e08c5c0578d9cd22c5852e517dae8f08fc90128e95e64aa45",
+      "bytes": 685,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_host/confusion_transpose_d_infershape.cpp",
+      "sha256": "12f25771bcf0045ea05a8929b8f739b345fc2b6bc1b561b3b3ce2b7aeea81fde",
+      "bytes": 3107,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_host/confusion_transpose_d_tiling.cpp",
+      "sha256": "98d5ef936e1ad1560fedd309f6cc43e23f729acc49a39c307100dc41997a6bdf",
+      "bytes": 5524,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_host/confusion_transpose_d_def.cpp",
+      "sha256": "d85c3ef446c9d173a11880bb3fb9319f120efbe44ba2f5334833201715ed5a25",
+      "bytes": 2987,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/examples/test_aclnn_confusion_transpose_d.cpp",
+      "sha256": "5df9d627a890514c2b357269d512297ac9b131676c50235dc56ada723785ecad",
+      "bytes": 2070,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/examples/run.sh",
+      "sha256": "e97b3128fa1652adbf640b8554af83390a6c6e13ce9316c119aba9896ab9a0c3",
+      "bytes": 762,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/examples/CMakeLists.txt",
+      "sha256": "9aa470a61d26c0b138dbe980a20e3c1335438505f66fa86dd9969e129127c84d",
+      "bytes": 728,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/samples/sample.py",
+      "sha256": "2a1a90bfd9d6060a05f619ad70696fc34f4327a1731cf1206175bf2374d668d5",
+      "bytes": 3215,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/samples/case.json",
+      "sha256": "8905d979c7cd25c385a3a33765b24a9ff677a774e46fc6096180d95a4a22438c",
+      "bytes": 1097,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/samples/reference.py",
+      "sha256": "004dfcf05aef4a9fc92e289ab0237ab51733d39311312f92a4c9160655ab17dd",
+      "bytes": 7032,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/run.sh",
+      "sha256": "b2fe6a70795cc442f94c57e08cb4768e96254e77d4861dbae7f477a6b6b7434b",
+      "bytes": 867,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/CMakeLists.txt",
+      "sha256": "8d5c1ef5b39bb2c5f8cab518e56908d8bb23f3dd722301efe38c1366c69f7b95",
+      "bytes": 2154,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_kernel/test_confusion_transpose_d.cpp",
+      "sha256": "c8d757fca93e4cee1833d7a11f9a3747863c1a9c4400cd4a673b71fd86d38a6c",
+      "bytes": 3410,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_kernel/confusion_transpose_d_tiling.h",
+      "sha256": "3fffb735a34df0381e32ca0b87f4a00673198d061ffc6b1eecce48490bc5d7f6",
+      "bytes": 1101,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "656c07f8e66ec7038c200434e31981cf32c8528502ae7ead1f33449ef63196f4",
+      "bytes": 3042,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_kernel/confusion_transpose_d_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_host/test_confusion_transpose_d_tiling.cpp",
+      "sha256": "cf5ba861d9076811be99e9643cdd478c96206d636264c84b6fe026ef39149c70",
+      "bytes": 3456,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "19519207c63624429eea8ca9d854e4b6804c16f8df6f1b143403e11f7ee7c12e",
+      "bytes": 1697,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "40677d06bb4556f4a86c140be3b3e434cb87fd1ca96c2559c302fd6f2095731e",
+      "bytes": 2602,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/02_ConfusionTransposeD/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1332827
+    },
+    {
+      "path": "operators/03_CtcLossV2/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/build.sh",
+      "sha256": "aef3f3cd29fa27d95d807766692a1663fdae099b2dd856d7bedcadfed8bd4e55",
+      "bytes": 4658,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/CMakeLists.txt",
+      "sha256": "27514ffa633328718bd2db43cd2a203469bb411724e30b27d45d83a0b451ac01",
+      "bytes": 855,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_kernel/ctc_loss_v2.h",
+      "sha256": "87606a7114f71a7eaa35c3acad5b7b15cc815e5baae5fdb4cfdce4e2f69d4d33",
+      "bytes": 9775,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_kernel/ctc_loss_v2_tiling_key.h",
+      "sha256": "33e27aabf944e16c8413fc95ece1161bd836074f5eba7151759a218d6c31acf1",
+      "bytes": 585,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_kernel/ctc_loss_v2.cpp",
+      "sha256": "d83664dc38350e20f993f7ebbec8b6e0f621bcb743bfc4f8eb09f1db94173820",
+      "bytes": 534,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_kernel/ctc_loss_v2_tiling_data.h",
+      "sha256": "e728e7862eb789d777ae67011420969900fa828300ce8121674a2197a624374f",
+      "bytes": 436,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_host/ctc_loss_v2_infershape.cpp",
+      "sha256": "3c24dedb588964448f0f6434e7ac3b4c03c221d673fdf3d0fe3ff2b74cd1fcc8",
+      "bytes": 2594,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_host/ctc_loss_v2_tiling.cpp",
+      "sha256": "22938cfe86eaa4008cd2a92f959bd63db41c5be99cf78950223eba667db82013",
+      "bytes": 3776,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_host/ctc_loss_v2_def.cpp",
+      "sha256": "9a06ab97e8540c808728234d73f493ecd64fdb97999ee393aebffcafc52798eb",
+      "bytes": 3778,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/examples/test_aclnn_ctc_loss_v2.cpp",
+      "sha256": "033c03ed7bf007b8004ef2e10a880cb74c01b68c43500809801c35eb4834610c",
+      "bytes": 2152,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/examples/run.sh",
+      "sha256": "962e107fa294318b6c004b5d99c6120c4f31f80bb4f8aea17b1e1ba8966cfddb",
+      "bytes": 742,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/examples/CMakeLists.txt",
+      "sha256": "8f9468af88095af8ae2ff7e9b55276291698e56e5a10d66345a215f47e8c0d7c",
+      "bytes": 698,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/samples/sample.py",
+      "sha256": "cc2ba4c5480930f0693b1b13be5b230e9c4e6e37efa8d20a9c3dfd57067af236",
+      "bytes": 3916,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/samples/case.json",
+      "sha256": "5516bd47bffb9d6b055376fb308d0ce37bb863dd5848c2aac18bd94e5a22a2bc",
+      "bytes": 2651,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/samples/reference.py",
+      "sha256": "4b98dacca498b4f0d12d92366698089540c771b2c6434a86786ceec0417f267b",
+      "bytes": 7716,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/run.sh",
+      "sha256": "43e0212630853ec15363cf51d9b38745b3c7752c6c90e13b90e96345b1fd44fa",
+      "bytes": 817,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/CMakeLists.txt",
+      "sha256": "d3193ac2e00a66cdabe26d171d3e8d5e56de94e934bfd156ebd29c37cd33020d",
+      "bytes": 2294,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_kernel/ctc_loss_v2_tiling.h",
+      "sha256": "ea9848852b49144ed00600ec9d7bef4313179421b56d74c1f25b85d6a5d7c528",
+      "bytes": 1021,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_kernel/test_ctc_loss_v2.cpp",
+      "sha256": "e3bb6700692b0d52411c10210437e1727114574fcba350730bac6136fe0d6d1c",
+      "bytes": 5242,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "028ea5877d8b0ddf4d54240bf25284a8e6839105464aa6f233a2a78307d77f82",
+      "bytes": 3032,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_kernel/ctc_loss_v2_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "466fed7c25050c1c3e2dd772be733f84381f4bfc898fe4b8b11210c93457bed8",
+      "bytes": 1687,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_host/test_ctc_loss_v2_tiling.cpp",
+      "sha256": "8ddc43062bdb12761b7e537d95ac5e82642e36376963ce2070e10ce5c74f3d37",
+      "bytes": 4737,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "d18e81d5496e2d18542e4248f0fe9ffc37f8cf96a50fb30437f3095ab0216de3",
+      "bytes": 2592,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/03_CtcLossV2/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1333584
+    },
+    {
+      "path": "operators/04_LayerNormV3/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/build.sh",
+      "sha256": "2196eda8286d1e576d95b938138036e7842bdf0632f61592fb6b0b2ce91cc06b",
+      "bytes": 4660,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/CMakeLists.txt",
+      "sha256": "29928898cfb8617a545cc6bb0b744ef78b9a7464f825928515697c4dbc285589",
+      "bytes": 859,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_kernel/layer_norm_v3.cpp",
+      "sha256": "541cccdbe23290ae12232dc71aeda7dec5854e456764c7fd84f6d22b88cfee6b",
+      "bytes": 1913,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_kernel/layer_norm_v3_tiling_data.h",
+      "sha256": "650a0a93a4a7b3352242f7360bc7a6b0b9bbe78c783d064fbc3cecbcbc674a42",
+      "bytes": 638,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_kernel/layer_norm_v3_tiling_key.h",
+      "sha256": "6b7935ed5abc81dec6da44f8b220c6b5cea4bba8889c95db69a916ef666720b6",
+      "bytes": 605,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_kernel/layer_norm_v3.h",
+      "sha256": "08c4f7f742df1815a4a3a6111aecd74688ccdb1d566b1419581b439a1ca343f2",
+      "bytes": 7439,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_host/layer_norm_v3_infershape.cpp",
+      "sha256": "585ff236968e8e787155ea30465932d5449f8e74c0602399556225fbfd5cb2e6",
+      "bytes": 1188,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_host/layer_norm_v3_tiling.cpp",
+      "sha256": "ea6840e6461284ca61f7c3b536743bf3ae4702d327259043534427ea9e0ffa32",
+      "bytes": 4979,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_host/layer_norm_v3_def.cpp",
+      "sha256": "ad17a2fb797cb67c8a7ff5b8c6e4c04e6fbea13a4f6f888c8d33e2f9f3c81da5",
+      "bytes": 8816,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/examples/run.sh",
+      "sha256": "08ade365c73f2f873569139b52e94fcf135ef12c863e3a8ca7b73ab3addaf620",
+      "bytes": 746,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/examples/test_aclnn_layer_norm_v3.cpp",
+      "sha256": "e845be5e716096a48bc54110537752b639263f99f055a1c3072cca80cf08a70a",
+      "bytes": 2183,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/examples/CMakeLists.txt",
+      "sha256": "ee72aac5c44d744393d595079fd0aba06b0246670e82dc02791bef09db644383",
+      "bytes": 704,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/samples/sample.py",
+      "sha256": "5520ca63e157d06f1ef5f26a1a284e4c2e643f2e466b0cd5bc3f4365b618520b",
+      "bytes": 3742,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/samples/case.json",
+      "sha256": "805377e005b544676c816e9957d1d77a11d6f3f3b398cd26db7291553b1f9d2d",
+      "bytes": 2604,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/samples/reference.py",
+      "sha256": "8eb2894b4857745cb1c1adb3395f7b5f800fc46e06a081bf5f4999247aa3ace1",
+      "bytes": 3136,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/run.sh",
+      "sha256": "a0a7d5c2f53d46838ae984cd054df1647ee9eed2283905bfec4e6d9fe64ca026",
+      "bytes": 827,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/CMakeLists.txt",
+      "sha256": "cbb7bdce0f689fe449cb1a9edbbe99def9c5565bf796adf78134a7f6604eee50",
+      "bytes": 2239,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_kernel/test_layer_norm_v3.cpp",
+      "sha256": "3b6e50fe390c0a0b49805ea80485d3a34ef2c213c49655ae9211819f5880ef14",
+      "bytes": 4773,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_kernel/layer_norm_v3_tiling.h",
+      "sha256": "46316d3da5fe068b8a8b747ac75c37c19d78797f3512ba3cec0006b0e8087a43",
+      "bytes": 1037,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "e8fb4a7dba2ad29664fd4c064072c6dfe850f1d78ec28e0620889aa5f5e1d599",
+      "bytes": 3034,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_kernel/layer_norm_v3_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_host/test_layer_norm_v3_tiling.cpp",
+      "sha256": "6498068ebfc85462dad2a7c7316d7d4e6ebcbede85ca074fbc4a751686c008cc",
+      "bytes": 4335,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "e58ae15100a6fdf4133340dabbb292714aa5ed8c1d17799331abe2cd75c02ef9",
+      "bytes": 1689,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "34d05091d7c97f6c3e7157129d1d34ba91223883b14cb8de68b56a6fd69acee9",
+      "bytes": 2594,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/04_LayerNormV3/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1334425
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/build.sh",
+      "sha256": "dac80276a3298f4a16f9e6824cec3d18d82650ba0116a229133a881a00dfa262",
+      "bytes": 4669,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/CMakeLists.txt",
+      "sha256": "63e64f53f66c9c7f87af1eb9a7ffa9e24b2b3e4ea89c2b6a11748de5f1ed7f76",
+      "bytes": 877,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_kernel/multilabel_margin_loss.h",
+      "sha256": "d60f9ebbaf544ec8f5086eb028b404659f41d20afbe4eff226c2682b3dc5dc02",
+      "bytes": 7915,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_kernel/multilabel_margin_loss.cpp",
+      "sha256": "831bca80c12fa5cdcf0624c3541bd0351cf112b01fe8b7235c7d96fe8dd1d479",
+      "bytes": 922,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_kernel/multilabel_margin_loss_tiling_key.h",
+      "sha256": "07336eeb662b4ef0f7d58c2b627e9552d7f5a63cafa827b6a6a475fe4bfae645",
+      "bytes": 695,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_kernel/multilabel_margin_loss_tiling_data.h",
+      "sha256": "392dc58deaeba406c150692d34be4d15ad9d4069050e79c3dd8ec90b7e0cfcdf",
+      "bytes": 435,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_host/multilabel_margin_loss_tiling.cpp",
+      "sha256": "dc2befd115cfca4987e6753acb8e3c48269171e2f07073a04260f9b0c948c749",
+      "bytes": 3310,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_host/multilabel_margin_loss_def.cpp",
+      "sha256": "a24cf1d7b0d7194474466732f00224b3500dec659bf517d22f4c813ccd0eacfa",
+      "bytes": 1691,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_host/multilabel_margin_loss_infershape.cpp",
+      "sha256": "6cbdf5ab0dded4607164c1fae3202fa5eb78e4ae1d7942283c736deb0c5847d9",
+      "bytes": 1272,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/examples/test_aclnn_multilabel_margin_loss.cpp",
+      "sha256": "0c119e6841a5737ba91177511eb3157e4fe1ff205715d265997f610126afb248",
+      "bytes": 1786,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/examples/run.sh",
+      "sha256": "9177683b39512b4259641a4ad097500202f8f0c9c515cfa01c782e30a6f2856e",
+      "bytes": 764,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/examples/CMakeLists.txt",
+      "sha256": "dfe9d2a6eeb1389a5f7f1141886f40018169f9572a966f08aceace4020bf2e33",
+      "bytes": 731,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/samples/sample.py",
+      "sha256": "8e2195aff5cd5b998a879a9735ec582c2142dadbbc2ee26e498dff449714d6a4",
+      "bytes": 3677,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/samples/case.json",
+      "sha256": "06eb3fb073d76406c352a6d929095c07256e508cfe94d050d8199262d62695fe",
+      "bytes": 1677,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/samples/reference.py",
+      "sha256": "0df28aadf45f5229ed8bd80c05d18fb1add71e41d005e3a29bb34b8a0d287bcc",
+      "bytes": 4189,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/run.sh",
+      "sha256": "0fa7d4687e91cb77f0d28d749dfa158ab0dfdb7ad23a6b3b45fbdfb0d96be17f",
+      "bytes": 872,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/CMakeLists.txt",
+      "sha256": "87d2f282003da472fa475cbea2c95a197c53eeee9850dbdef29924a49acb5cca",
+      "bytes": 2212,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_kernel/test_multilabel_margin_loss.cpp",
+      "sha256": "b5909e8f196fc614e6c38705865d44f09c4fdfbe498476a5bcf4803c8e85c6ca",
+      "bytes": 4238,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_kernel/multilabel_margin_loss_tiling.h",
+      "sha256": "d8b00b926853b948a4fc26526c2b39ef9c55ab571b2034a4acf3b4cb2fd8ffac",
+      "bytes": 1109,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "53d33fbc30d7035af35461db4deed51d34d3d91e90fe3b5a6a8000f0901d48a3",
+      "bytes": 3043,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_kernel/multilabel_margin_loss_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "047eb496446f8d01f416e4966a234477c18ebe938916728c856d4770ebf4e04a",
+      "bytes": 1698,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_host/test_multilabel_margin_loss_tiling.cpp",
+      "sha256": "2663e6536307acf3f809f530ffecec4b6c6aa609acd3d320f93f393125f47504",
+      "bytes": 3792,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "4e385994c050536f3395646c9293001fba82dbe75d332f2706c66f8490b73598",
+      "bytes": 2603,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/05_MultilabelMarginLoss/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1334738
+    },
+    {
+      "path": "operators/06_PadV3Grad/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/build.sh",
+      "sha256": "3d1aec7a6644163f6db2924748843774f1d100b4289c986c3456e8214222e214",
+      "bytes": 4658,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/CMakeLists.txt",
+      "sha256": "e497dee58e2f9bb8faed63634be17513b3312aad0215e372e6f4437a27bb0195",
+      "bytes": 855,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_kernel/pad_v3_grad.cpp",
+      "sha256": "698773b664a97100f4cf8809f587691c1cc033724d12d8a9dc1cc2c8f14925a5",
+      "bytes": 699,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_kernel/pad_v3_grad_tiling_key.h",
+      "sha256": "15621b2dd6a6ab2ba5de75c8071b8ec768dfb6df99e3ddbb19769d514a18d8b3",
+      "bytes": 585,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_kernel/pad_v3_grad.h",
+      "sha256": "e0fde6741b448ace1caed469e23fb3286028ac1f48fc4310091810427adbe991",
+      "bytes": 5302,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_kernel/pad_v3_grad_tiling_data.h",
+      "sha256": "918173860a0ad46ccbbf2c3c3299e99a837b7708cf348f5f52acacb5ce7c7af0",
+      "bytes": 515,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_host/pad_v3_grad_def.cpp",
+      "sha256": "4d9f975159ad878074d5067881a3f6bb573176bbd2e525bac399aac47a3b9513",
+      "bytes": 1388,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_host/pad_v3_grad_tiling.cpp",
+      "sha256": "ce190ee5a0fc76c7d2b6f6bf19a085837a77c744f33172838ba0c9cb6eec4ce6",
+      "bytes": 3349,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_host/pad_v3_grad_infershape.cpp",
+      "sha256": "c5883f1df545ecfc2e6455bf178d9f21c6ca0ff5b8dd74e90efebd67178efccb",
+      "bytes": 3139,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/examples/run.sh",
+      "sha256": "46cb83c880d178112853b066c6cb30b763a2c8018be06ffdaa232b4a05e165f7",
+      "bytes": 742,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/examples/test_aclnn_pad_v3_grad.cpp",
+      "sha256": "5ab9a12b4eb2fffcbf07fc2af599883f0a1b33de7c5e1d7858a31a55d92c8380",
+      "bytes": 1670,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/examples/CMakeLists.txt",
+      "sha256": "59da02da218c3886d8de41b3c3314dc207bdd5f2e4dc2e52d5a35f50ca66d5ba",
+      "bytes": 698,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/samples/sample.py",
+      "sha256": "2950dfbede5aac86040755923f2282e8f29246e16c5f63b253bcc084d87249d8",
+      "bytes": 3364,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/samples/case.json",
+      "sha256": "4ed5b04487ac94773d32b92b72478a5b42200695d9a694a54b431c89903f75ec",
+      "bytes": 1657,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/samples/reference.py",
+      "sha256": "1542d63e602aa3aaa60242e91ea0d6a8ac038bab788c6898dc4777557f040ed3",
+      "bytes": 7992,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/run.sh",
+      "sha256": "8077868c31345d5c9cd3a3ff94d45c40fd5934aa18972673bb37dbd431a6be9c",
+      "bytes": 817,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/CMakeLists.txt",
+      "sha256": "8c5e7a12fe0115ba81f6f3dc2e9d1184a2831f2507d42d8773db4d1dccceb3f3",
+      "bytes": 2173,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_kernel/test_pad_v3_grad.cpp",
+      "sha256": "3cbc5015a836392c0f6604ac8d9e0a29a333cc8c395037d01b4a832d18c7ef61",
+      "bytes": 3642,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_kernel/pad_v3_grad_tiling.h",
+      "sha256": "fbd6bdcf077919c7c93a44d9525cb4b13d7609e64aa13fa98f601ea8843e7681",
+      "bytes": 1021,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "fb479d1340207a931a7111cb97343d266b100c7f3d2a436c4f080b44ff224dd6",
+      "bytes": 3032,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_kernel/pad_v3_grad_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_host/test_pad_v3_grad_tiling.cpp",
+      "sha256": "0a425c4474bf351310634a3876d4b39da7ef97f9b9c160b5bb09aace4a6a70e4",
+      "bytes": 3416,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "e820cf19f2906a70776ebb363f571992a8874a87d35c86e545decb4d5265ff68",
+      "bytes": 1687,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "6a7f5c6cc8a3ed906de7fd32299f467dd0a39a4b2262c765fb127957be30322f",
+      "bytes": 2592,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/06_PadV3Grad/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1335076
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/build.sh",
+      "sha256": "f7dcb013694c59e8ef8cb8713919f0c0919c941df16ef8c468b69e4d5a5cbb3c",
+      "bytes": 4665,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/CMakeLists.txt",
+      "sha256": "85103159ac84fce4fe67ad82fe5ba2f6974a9f28d8205f138bbb9212079deb90",
+      "bytes": 869,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_kernel/p_relu_grad_update.cpp",
+      "sha256": "36665d1e2bafc45888cd7641718d33e5dd2c3e67c60dec31ed4f0aa87f52a6a8",
+      "bytes": 933,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_kernel/p_relu_grad_update.h",
+      "sha256": "bc8687e546a4697aef4a1172c1ce78f1df94d3b91e6761d0f211b602afa462d1",
+      "bytes": 2743,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_kernel/p_relu_grad_update_tiling_data.h",
+      "sha256": "ebbd9c1ff503743234d438edbf4f97fd2aebcb8de8b736ac02757c2f4f4a2c59",
+      "bytes": 336,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_kernel/p_relu_grad_update_tiling_key.h",
+      "sha256": "339f323f6f516de9d751cb8fccbd53998b231a9d9e13d14f606f17e4f362ccfa",
+      "bytes": 646,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_host/p_relu_grad_update_def.cpp",
+      "sha256": "bc3f90be31217aa6fc5b614c772048b2c9e04d98148af3c1f9091c943337653b",
+      "bytes": 1889,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_host/p_relu_grad_update_infershape.cpp",
+      "sha256": "d99a069e896234adf8927e2fc4f0911fb677538458330d747b4dfc25ea8b7187",
+      "bytes": 982,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_host/p_relu_grad_update_tiling.cpp",
+      "sha256": "c5538aba86f3d933378117435f9296794f9d03a365dae3f400a9454dc18dc9ac",
+      "bytes": 3738,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/examples/run.sh",
+      "sha256": "11b8d3fff5f5d6d98536e80a1e64bc8292328bb759a49f9219a3b94c080b63aa",
+      "bytes": 756,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/examples/test_aclnn_p_relu_grad_update.cpp",
+      "sha256": "aad97eab6aa435bddbfa8c3e424a02159dd4c6a9e1571f3d071c5f1aa82058e4",
+      "bytes": 1854,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/examples/CMakeLists.txt",
+      "sha256": "ee4f416c5ff131568142e7e9187c9c8d6c94bdee4e8992cea45500fa8e2b2309",
+      "bytes": 719,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/samples/sample.py",
+      "sha256": "f8b63b30a32b450576e93d2e4fbecb7fd5e4b177de2027cdaf781c957c217a7b",
+      "bytes": 3606,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/samples/case.json",
+      "sha256": "3e80ef774455fad621b320312f935d4a1ad4733e12ce5aa9a60d67dc3aa43315",
+      "bytes": 2185,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/samples/reference.py",
+      "sha256": "fe44f69b6e181031a349e25a8da18a06d3cee8913f6b7692c512f7fa28972028",
+      "bytes": 2965,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/run.sh",
+      "sha256": "08529ac59892bf6d4e7bf6c817741904bf1f1aeb35138989a342a91dd07e5347",
+      "bytes": 852,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/CMakeLists.txt",
+      "sha256": "40dcb7f41a7c8997a91b9e65da428bb15ca9b11ce00f1b11381949d3a9407a56",
+      "bytes": 2234,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_kernel/test_p_relu_grad_update.cpp",
+      "sha256": "1063919d320eb9a1b323b902d5165588ceb0d3da3bd4fb3d20c392e448572a73",
+      "bytes": 4584,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_kernel/p_relu_grad_update_tiling.h",
+      "sha256": "8289b95c12f3fa81197cbd7640662c839061151fecf66d1f57ab2ebf1ae7310d",
+      "bytes": 1071,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "4be89a8f04bbc30a58034aec988c99f1b2dbf3965dd0e9570201c69a23f28492",
+      "bytes": 3039,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_kernel/p_relu_grad_update_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_host/test_p_relu_grad_update_tiling.cpp",
+      "sha256": "76ae4f6ccd614460d8d0635eaa3b768ee2fe07eb64b832b272749476d33bdf03",
+      "bytes": 3917,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "63fd175be4db9c9adcf8652db640451103bc536b18ca5c0bc489139346c7a998",
+      "bytes": 1694,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "d1cac3f47a77496540876eb5c79aecb57b46a1353b6e8aa359c2104284bbe44b",
+      "bytes": 2599,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/07_PReluGradUpdate/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1335685
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/build.sh",
+      "sha256": "227218ab47a29582b4008f546ce4fd47ab2a533352bc90a8b3ad25480973cc5d",
+      "bytes": 4667,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/CMakeLists.txt",
+      "sha256": "45014b4574fc626ed14b74706046521db96dee10638ff15ae37bd9328eff9b54",
+      "bytes": 873,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_kernel/quant_update_scatter_tiling_data.h",
+      "sha256": "8b676eb9ebdf9643c43937e3098123fab5a77a59cf33647251b642ed2cd76d22",
+      "bytes": 565,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_kernel/quant_update_scatter.h",
+      "sha256": "79e5d7e7aac0b1a9890a6b4e16e74702fec4ec7f0ee918498c1efe038bdfbadb",
+      "bytes": 4030,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_kernel/quant_update_scatter.cpp",
+      "sha256": "683d3075880de836be7e04311c37449efd166236786555136c275f14dde7773f",
+      "bytes": 892,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_kernel/quant_update_scatter_tiling_key.h",
+      "sha256": "5fc9c4e7bdbd171cc25ea7b3e0e5a6b953d2a2c61552d454c29320dae2e9f617",
+      "bytes": 675,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_host/quant_update_scatter_tiling.cpp",
+      "sha256": "000f10e9fef6b140b3273e786c624dc33459ec0cf7ab46f83c2155d77a193ded",
+      "bytes": 5347,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_host/quant_update_scatter_def.cpp",
+      "sha256": "a5567cfb8a789092a8ae008b3b2f6151dcb63b59a14f73f1a8cee5c5f42f7f8f",
+      "bytes": 2786,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_host/quant_update_scatter_infershape.cpp",
+      "sha256": "a0d22633a504887e1947c12dad3bdf4afee0a0dec7009959d8a0da7e588d8668",
+      "bytes": 539,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/examples/run.sh",
+      "sha256": "abd37927b9e5f0d0c4525b55e5b0e3f205dccb52c5a975accbf52c08fc02e35b",
+      "bytes": 760,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/examples/test_aclnn_quant_update_scatter.cpp",
+      "sha256": "5cb0903e3c3475395b7b65f01736258155fbf9c3b1c9433e05660fdece18f8e4",
+      "bytes": 2205,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/examples/CMakeLists.txt",
+      "sha256": "75a07aa26abaf1632ea90fabc4b752f3b0b7c8df265172db6a4a812c80a6e350",
+      "bytes": 725,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/samples/sample.py",
+      "sha256": "c457462febe837358c96676a4e59fbcc1245aa7b64c68d587b5b482a91ba9eff",
+      "bytes": 4522,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/samples/case.json",
+      "sha256": "ce10dd548f27eb77235d16706d4112e1c100f450da14bcb67673a599f60ffbaf",
+      "bytes": 3774,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/samples/reference.py",
+      "sha256": "650889469b037b41018f7e952716088bc42245d300b1eb622c111598a5523194",
+      "bytes": 3702,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/run.sh",
+      "sha256": "bc935549a1334820808446bae3b3305f8c37b8e6d6d5619b58c53e81f8b8b369",
+      "bytes": 862,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/CMakeLists.txt",
+      "sha256": "bfe52e5d5e8c3d07d8442a1e2246d388a99e161b722dcd2b4d3e27dcf8916213",
+      "bytes": 2286,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_kernel/quant_update_scatter_tiling.h",
+      "sha256": "892b4f8c98349626ddb926bc484b86cea79fad15e9db281607122b9a8468c14d",
+      "bytes": 1093,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_kernel/test_quant_update_scatter.cpp",
+      "sha256": "95c7797fab4781c68528ae98aa52bdee25bc2c6c4d82dbd20e2102c86a20da88",
+      "bytes": 5130,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "7b3c9583099f4d12b8422664cf39ddecab84f49d1e61fc9b5c2bc7fbf3253cdb",
+      "bytes": 3041,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_kernel/quant_update_scatter_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_host/test_quant_update_scatter_tiling.cpp",
+      "sha256": "25e2bde67d61957d4ae0459f50722802b23c526353f4ce0b26eeaf80bf9f376e",
+      "bytes": 4898,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "a1076843cb7d9b525ad5b91ac523c60d3c0307ff456ddca48fd9ee64f450e9c0",
+      "bytes": 1696,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "bb2481263bd919033453f1d43a7d21d139005950c47f5a92d554601a6fce2b9f",
+      "bytes": 2601,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/08_QuantUpdateScatter/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1336179
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/build.sh",
+      "sha256": "fd4dd9e68ba304f1cce364578bd9fd71813081ecf7f7c3c6a395491beb7aa84d",
+      "bytes": 4665,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/CMakeLists.txt",
+      "sha256": "5e8886aa50bc698e1670927d035326c18f7a8637eca3d9952222fdd0626c3a9d",
+      "bytes": 869,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_kernel/strided_slice_grad_tiling_data.h",
+      "sha256": "4370c4be97b4bdb384dab1af3ac4a4ce0179f3244291187e9949e0c41a43548c",
+      "bytes": 852,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_kernel/strided_slice_grad.h",
+      "sha256": "75285e8bb7a4cc399fe5bda3b56058872b672b8ddfe2dc4a697c8e3d0b59f3be",
+      "bytes": 9432,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_kernel/strided_slice_grad.cpp",
+      "sha256": "7583baca07a3b4e2b8c32501d632ae50ed9ce5e38ad802fb6e157f281b01f501",
+      "bytes": 1168,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_kernel/strided_slice_grad_tiling_key.h",
+      "sha256": "0b2591b38f0249c480eae9b1109bb1f177777ae701506976e8f3f9f635bb8056",
+      "bytes": 655,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_host/strided_slice_grad_infershape.cpp",
+      "sha256": "dca8cff28f2dff8df8b27a73da1b2d65701b214b1a4406660804a4b3d4b873eb",
+      "bytes": 1623,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_host/strided_slice_grad_def.cpp",
+      "sha256": "e2ebf2e54d9602a901977c9bb0528fd95c948010f4f6ded43fca3a4d01bd7529",
+      "bytes": 17093,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_host/strided_slice_grad_tiling.cpp",
+      "sha256": "a10c9f1d2ea0210f8078e53d3db63eef69279e7e19132e1f89657379b2f8240b",
+      "bytes": 4637,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/examples/run.sh",
+      "sha256": "9d52990ffca3dda8579963f57fbf3513ae0ab576e37bf56f24e151adc534715d",
+      "bytes": 756,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/examples/test_aclnn_strided_slice_grad.cpp",
+      "sha256": "f3d79c2fd5bbebfbf7bb02d84f15ce2d9b411b0bb70d747d00b0ff088e70e504",
+      "bytes": 2206,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/examples/CMakeLists.txt",
+      "sha256": "02a118fa02846fcf733ab49484b3559301a38898a4bcdd6932e4453b09a3ebf8",
+      "bytes": 719,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/samples/sample.py",
+      "sha256": "650671fe82966835ab2f7bdf1d359a2cae366f327d9edc4e7cf303de87dc1e2b",
+      "bytes": 3817,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/samples/case.json",
+      "sha256": "d67ee3e2d3b17ccb3643b3ee49f14ba6a0c8db9612a1f76e4a048366db2098f5",
+      "bytes": 2840,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/samples/reference.py",
+      "sha256": "d33b5c5f42ebda8fed8d4869263d25707b1c65167056b38333ad4ef8334af941",
+      "bytes": 6002,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/run.sh",
+      "sha256": "b6a3249626e0cd2249381267c92d264ec84e0b457cc1bfd21581ee5704d572a9",
+      "bytes": 852,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/CMakeLists.txt",
+      "sha256": "b35ca8dcdfb73bd97a4a385178ce339a441066d5ccd26d6ffbf832dcd4619c63",
+      "bytes": 2256,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_kernel/test_strided_slice_grad.cpp",
+      "sha256": "2e8fad3236b5f12ff88eb037c23c9f1ad2567d71d3aa3f99c6cbe2e0ffa5ab21",
+      "bytes": 4804,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_kernel/strided_slice_grad_tiling.h",
+      "sha256": "ff4b2f11a0d314b55ce7eccd8c43d603cf105d60268f310a987e6173a6edc092",
+      "bytes": 1077,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "edefed2f282cc2ddf99454f69c9e30c741a49c5e58a88f3aa90284930743afee",
+      "bytes": 3039,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_kernel/strided_slice_grad_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_host/test_strided_slice_grad_tiling.cpp",
+      "sha256": "061f574bd011b087dfb1861ae0ca5809047d0313678b737a6f83cbc9ff7c8313",
+      "bytes": 4685,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "1483a92f76572bfd81819693b2ceb7026a636b8f04f7efd31d1e981d8439f8c3",
+      "bytes": 1694,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "c1d3bbf65ef9e8657fb951fd3df53e7870be0f187e55e091c2d901eff85398af",
+      "bytes": 2599,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/09_StridedSliceGrad/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1345403
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/README.md",
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4",
+      "bytes": 1495,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/build.sh",
+      "sha256": "5967c12036d0d1754d67c94164e4e204cada2bd4f4e1fffb9ae9de0f3374666b",
+      "bytes": 4675,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/CMakeLists.txt",
+      "sha256": "b11a5e59b2c8c86666c11eb1b981fce55eb9a32c59cce4cc5b7ec60d8825bbdc",
+      "bytes": 889,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_kernel/sync_batch_norm_gather_stats_tiling_key.h",
+      "sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "bytes": 737,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_kernel/sync_batch_norm_gather_stats.h",
+      "sha256": "023012e7547e8bb9f358ef50abc9c00c7c6508d7017f3731caea2326e6a40e0f",
+      "bytes": 7778,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_kernel/sync_batch_norm_gather_stats.cpp",
+      "sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "bytes": 1517,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_kernel/sync_batch_norm_gather_stats_tiling_data.h",
+      "sha256": "aa79fe51a8a9c246b28e47d2d269842311c527a2c44ad28b33f2e1334347bf8d",
+      "bytes": 340,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_kernel/CMakeLists.txt",
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b",
+      "bytes": 377,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_host/sync_batch_norm_gather_stats_def.cpp",
+      "sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "bytes": 3787,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_host/sync_batch_norm_gather_stats_infershape.cpp",
+      "sha256": "b9e2f65b2b5fdf34f35386ade90b63243a5080481257deb3a08cca2f0c6d16f1",
+      "bytes": 776,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_host/sync_batch_norm_gather_stats_tiling.cpp",
+      "sha256": "ee373a0f8eaa4c8c8b699c2aa67250bc184f4e362099a9b38e8df4967f9d3bd8",
+      "bytes": 3362,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/op_host/CMakeLists.txt",
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b",
+      "bytes": 3609,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/examples/sample_support.h",
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e",
+      "bytes": 3051,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/examples/run.sh",
+      "sha256": "f576c9d8a4b318702db4911b72ab31aaabeb89b08cc1604cca058487f56a9fc9",
+      "bytes": 776,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/examples/test_aclnn_sync_batch_norm_gather_stats.cpp",
+      "sha256": "df4a2d8b9ade7dd812507f0fadfe92a6b9ab3b7bd71f7fd638b15cb10682bda2",
+      "bytes": 2600,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/examples/CMakeLists.txt",
+      "sha256": "7914f8f3884624dfad898627519d3c9c9cfeb76e7e747ce952ffb38e4348cdb6",
+      "bytes": 749,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/samples/sample.py",
+      "sha256": "36d802424d01997a2c64c024547201cacf23e8a4e063b88acad59c1848cf1c32",
+      "bytes": 4088,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/samples/case.json",
+      "sha256": "1da760ed6e04c35e4c615d05677bbe4681dcd31b675c35d49b37eae348901663",
+      "bytes": 3711,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/samples/reference.py",
+      "sha256": "72005ca1bbf0fad8c4d04132a2ae766ce70a6ab7dc621d2fe4bd3efb93dfb77f",
+      "bytes": 4755,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/run.sh",
+      "sha256": "a274c68e68106013e8123cedba26851d0a9245b230bbd10b00316ec15094f793",
+      "bytes": 902,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/CMakeLists.txt",
+      "sha256": "64e123835eac0ae8bb711fedc297406a62c43d7bec74bc8c160248350401f863",
+      "bytes": 2385,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/infershape_context_faker.h",
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415",
+      "bytes": 5293,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/infershape_case_executor.h",
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423",
+      "bytes": 473,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/tiling_context_faker.h",
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3",
+      "bytes": 7386,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/infershape_context_faker.cpp",
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94",
+      "bytes": 1469,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/tiling_context_faker.cpp",
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192",
+      "bytes": 2046,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/infershape_case_executor.cpp",
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f",
+      "bytes": 10151,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/tiling_case_executor.cpp",
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516",
+      "bytes": 44090,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/tiling_case_executor.h",
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c",
+      "bytes": 1119,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/common/any_value.h",
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca",
+      "bytes": 3093,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_kernel/sync_batch_norm_gather_stats_tiling.h",
+      "sha256": "9deb11796c66ba4c839e8d9fc8a110a6cb182dbc41d27427002419652cad1b51",
+      "bytes": 1145,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_kernel/test_sync_batch_norm_gather_stats.cpp",
+      "sha256": "182ca021d7b4ebb4f1c93a576e24a01f8965031cf20a15668a8c87be25f03f76",
+      "bytes": 6705,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_kernel/CMakeLists.txt",
+      "sha256": "845161aedc2bf90c59a6f6d3d61be7e07d423821895cd9cbfe43dee2b6afe406",
+      "bytes": 3049,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_kernel/sync_batch_norm_gather_stats_data/README.md",
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934",
+      "bytes": 97,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_host/test_sync_batch_norm_gather_stats_tiling.cpp",
+      "sha256": "f306bc14980b7a4e1bf644fadc91fcb8fe39b59a09d204ea8b9a5426085aaa1a",
+      "bytes": 5778,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_host/test_op_host_main.cpp",
+      "sha256": "4a958113293a6cd842a68aaaca9b271d2f722fc4b339fc98ac2a7e7b3edf8490",
+      "bytes": 1704,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/op_host/CMakeLists.txt",
+      "sha256": "487d63f38ce453ba1598d96d04ed8540791d630494f6af1fb177f87481c8f982",
+      "bytes": 2609,
+      "submission_id": 1337729
+    },
+    {
+      "path": "operators/10_SyncBatchNormGatherStats/tests/ut/cmake/BuildGoogleTest.cmake",
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93",
+      "bytes": 662,
+      "submission_id": 1337729
+    }
+  ]
+}
