@@ -1,3 +1,0 @@
-# Retain source bytes so the archival hashes remain valid across platforms.
-* -text
-*.sh linguist-language=Shell
